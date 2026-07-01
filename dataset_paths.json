@@ -1,0 +1,22 @@
+﻿{
+  "coco_full_root": "data/COCO",
+  "coco_subset_root": "data/COCO_subset_20k",
+  "coco_smoke_root": "data/COCO_mini",
+  "voc_root": "data/VOCdevkit",
+  "visdrone_root": "data/VisDrone2019",
+  "visdrone_train_ann": "data/VisDrone2019/VisDrone2019-DET-train/annotations/train.json",
+  "visdrone_val_ann": "data/VisDrone2019/VisDrone2019-DET-val/annotations/val.json",
+  "visdrone_yolov8x_pseudo_train_ann": "data/VisDrone2019/VisDrone2019-DET-train/annotations/train_yolov8x_pseudo_thr0_40.json",
+  "visdrone_yolov8x_pseudo_train_ann_thr0_25": "data/VisDrone2019/VisDrone2019-DET-train/annotations/train_yolov8x_pseudo_thr0_25.json",
+  "visdrone_yolov8x_pseudo_train_ann_thr0_40": "data/VisDrone2019/VisDrone2019-DET-train/annotations/train_yolov8x_pseudo_thr0_40.json",
+  "visdrone_yolov8x_pseudo_train_ann_thr0_60": "data/VisDrone2019/VisDrone2019-DET-train/annotations/train_yolov8x_pseudo_thr0_60.json",
+  "yolov8x_coco_weights": "checkpoints/teacher/yolov8x.pt",
+  "coco_full_yolov8x_pseudo_train_ann": "data/COCO/annotations/instances_train2017_yolov8x_pseudo_thr0_40.json",
+  "coco_full_yolov8x_pseudo_train_ann_thr0_25": "data/COCO/annotations/instances_train2017_yolov8x_pseudo_thr0_25.json",
+  "coco_full_yolov8x_pseudo_train_ann_thr0_40": "data/COCO/annotations/instances_train2017_yolov8x_pseudo_thr0_40.json",
+  "coco_full_yolov8x_pseudo_train_ann_thr0_60": "data/COCO/annotations/instances_train2017_yolov8x_pseudo_thr0_60.json",
+  "coco_smoke_yolov8x_pseudo_train_ann": "data/COCO_mini/annotations/instances_train2017_yolov8x_pseudo_thr0_40.json",
+  "coco_smoke_yolov8x_pseudo_train_ann_thr0_25": "data/COCO_mini/annotations/instances_train2017_yolov8x_pseudo_thr0_25.json",
+  "coco_smoke_yolov8x_pseudo_train_ann_thr0_40": "data/COCO_mini/annotations/instances_train2017_yolov8x_pseudo_thr0_40.json",
+  "coco_smoke_yolov8x_pseudo_train_ann_thr0_60": "data/COCO_mini/annotations/instances_train2017_yolov8x_pseudo_thr0_60.json"
+}

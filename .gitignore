@@ -1,0 +1,20 @@
+﻿__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+work_dirs/
+outputs/
+logs/
+results/
+*.log
+*.tmp
+.DS_Store
+
+# Keep public initialization/teacher weights under checkpoints/.
+# Trained experiment checkpoints should not be committed unless explicitly intended.
+checkpoints/others/
+
+# External checkpoint weights are distributed separately.
+checkpoints/**/*.pth
+checkpoints/**/*.pt
