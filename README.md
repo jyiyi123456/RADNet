@@ -58,17 +58,6 @@ checkpoints/
     retinanet_r50_fpn_2x_coco.pth
     yolov8x.pt
 ```
-
-## What Is Not Included
-
-The repository intentionally excludes:
-
-- trained RAD student checkpoints produced by our experiments;
-- teacher and student initialization weights, which are distributed through the Baidu Netdisk link above;
-- `work_dirs`, logs, tensorboard files, metrics, and result JSON/CSV files;
-- one-click reproduction launchers and local utility runners;
-- private local dataset paths.
-
 ## Installation
 
 The code was prepared for Python 3.8, PyTorch 2.0.1, CUDA 11.7, MMEngine 0.8.4, MMCV 2.0.1, and MMDetection 3.1.0. See `docs/ENVIRONMENT.md` for details.
